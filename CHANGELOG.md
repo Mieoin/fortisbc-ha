@@ -1,0 +1,23 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
+[Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-02
+
+### Added
+
+- Sign-in to FortisBC Account Online over plain HTTP (SAML 2.0 / CA SiteMinder), with cookies kept
+  between checks; a verification-code step and re-authentication in the config flow; a choice of
+  account when a login holds several.
+- Sensors: balance owing, last bill, bill due date, next bill date, last payment, last billing period
+  usage (GJ) and average temperature, meter reading, basic charge, cost of gas, and the variable rate
+  including GST (usable as the Energy dashboard gas price).
+- External statistics `fortisbc:<account>_gas_consumption` (GJ) and `fortisbc:<account>_gas_cost`
+  (CAD), each billing period spread evenly over its hours in local time; history beyond the portal's
+  24 months is kept.
+- Bill PDFs are read once for line items, rates and meter readings.
+- Diagnostics with the username, password and account number redacted.

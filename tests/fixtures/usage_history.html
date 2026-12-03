@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html><head><title>Usage history &gt; FortisBC</title></head>
+<body>
+<form id="userinfi_logout_form" name="userinfi_logout_form" method="post" action="/hcl-axon.com~iem~cssweb/pages/billing/billpymthistory.xhtml">
+<input type="hidden" name="userinfi_logout_form" value="userinfi_logout_form" />
+<input type="hidden" name="userinfi_logout_form:logoutInititaed" value="" />
+<input type="hidden" name="javax.faces.ViewState" value="_id101" />
+</form>
+<form id="navigation" name="navigation" method="post" action="/hcl-axon.com~iem~cssweb/pages/billing/billpymthistory.xhtml">
+<input type="hidden" name="navigation" value="navigation" />
+<a id="navigation:paymentHistory" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.getElementById('navigation'),{'navigation:paymentHistory':'navigation:paymentHistory'},'');}return false">Bill &amp; payment history</a>
+<a id="navigation:consumptionHistory" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.getElementById('navigation'),{'navigation:consumptionHistory':'navigation:consumptionHistory'},'');}return false">Usage history</a>
+<a id="navigation:multipleAccount" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.getElementById('navigation'),{'navigation:multipleAccount':'navigation:multipleAccount'},'');}return false">Accounts summary</a>
+<input type="hidden" name="javax.faces.ViewState" value="_id101" />
+</form>
+
+<h1>Usage history</h1>
+<form id="consumptionHistory" name="consumptionHistory" method="post" action="/hcl-axon.com~iem~cssweb/pages/account/consumtionHis.xhtml">
+<input type="hidden" name="consumptionHistory" value="consumptionHistory" />
+<input id="consumptionHistory:fromDate" type="hidden" name="consumptionHistory:fromDate" value="" />
+<select id="consumptionHistory:selectDateRangeEleXYZ" name="consumptionHistory:selectDateRangeEleXYZ" onchange="javascript:loadConsumpJs1(this.form.id,'dateFromElectricXYZ','dateToElectricXYZ','ShowPasswordEleXYZ','XYZ', 'customerOnNETIDXYZ')">
+<option value="-3">Last 3 months</option><option value="-6" selected="selected">Last 6 months</option><option value="-24">Last 24 months</option></select>
+<script id="consumptionHistory:j_id227" type="text/javascript">//<![CDATA[
+loadConsumpGraphXYZ=function(param1XYZ,param2XYZ,param3XYZ,cXYZ,dXYZ,eXYZ,fXYZ){A4J.AJAX.Submit('_viewRoot','consumptionHistory',null,{'actionUrl':'/hcl-axon.com~iem~cssweb/pages/account/consumtionHis.xhtml?javax.portlet.faces.DirectLink=true','oncomplete':function(request,event,data){graphAJAXcallback(data,'XYZ','')},'parameters':{'consumptionHistory:j_id227':'consumptionHistory:j_id227','param1XYZ':param1XYZ,'param2XYZ':param2XYZ,'param3XYZ':param3XYZ,'cXYZ':cXYZ||'0099999991','dXYZ':dXYZ||'Mar 14, 2026','eXYZ':eXYZ||'','fXYZ':fXYZ||'0099999994'} } )};
+//]]></script>
+<script id="consumptionHistory:j_id254" type="text/javascript">//<![CDATA[
+loadRateXYZ=function(param1XYZ){A4J.AJAX.Submit('_viewRoot','consumptionHistory',null,{'actionUrl':'/hcl-axon.com~iem~cssweb/pages/account/consumtionHis.xhtml?javax.portlet.faces.DirectLink=true','parameters':{'param1XYZ':param1XYZ||'0099999991','consumptionHistory:j_id254':'consumptionHistory:j_id254'} } )};
+//]]></script>
+<table id="consumptionHistory:conspdtXYZ"><tr><th>Bill from date</th><th>Bill to date</th><th># of days</th><th>Billed GJ</th><th>Average temp &#176;C</th></tr><tr><td>No records found</td></tr></table>
+<input id="consumptionHistory:dateFrom2XYZ" type="text" name="consumptionHistory:dateFrom2XYZ" value="Jun 2, 2026" />
+<input id="consumptionHistory:dateTo2XYZ" type="text" name="consumptionHistory:dateTo2XYZ" value="Dec 2, 2026" />
+<button type="button" class="btn btn-default" id="download2XYZ" onclick="javascript:opeDailyCnsmpReport('XYZ',this.form.id, '0099999991', 'Mar 14, 2026', '', '0099999994')" title="Download File">Download File</button>
+<input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="_id102" autocomplete="off" />
+</form>
+</body></html>

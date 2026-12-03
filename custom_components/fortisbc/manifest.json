@@ -1,0 +1,20 @@
+{
+  "domain": "fortisbc",
+  "name": "FortisBC",
+  "codeowners": [
+    "@Mieoin"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "recorder"
+  ],
+  "documentation": "https://github.com/Mieoin/fortisbc-ha",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Mieoin/fortisbc-ha/issues",
+  "requirements": [
+    "beautifulsoup4>=4.15.0",
+    "pypdf==7.2.0"
+  ],
+  "version": "0.1.0"
+}

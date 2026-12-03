@@ -1,0 +1,12 @@
+# Every line and branch of custom_components/fortisbc is exercised by the tests; a run below
+# 100% fails (CI, the pre-push hook, or `pytest --cov=custom_components/fortisbc`).
+# Unreachable code should be removed rather than excluded.
+
+[run]
+branch = True
+source = custom_components/fortisbc
+
+[report]
+fail_under = 100
+show_missing = True
+skip_covered = True

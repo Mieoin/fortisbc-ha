@@ -1,0 +1,16 @@
+# Lint settings close to Home Assistant core's.
+target-version = "py314"
+line-length = 120
+
+[lint]
+select = ["E", "F", "W", "B", "UP", "SIM", "I", "PL", "RUF", "ASYNC", "PTH", "DTZ"]
+ignore = ["PLR0913", "PLR2004", "PLR0912", "PLR0915", "PLR0911"]
+
+[lint.isort]
+force-sort-within-sections = true
+known-first-party = ["custom_components"]
+combine-as-imports = true
+section-order = ["future", "standard-library", "third-party", "homeassistant", "first-party", "local-folder"]
+
+[lint.isort.sections]
+homeassistant = ["homeassistant"]

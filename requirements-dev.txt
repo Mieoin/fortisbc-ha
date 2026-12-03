@@ -1,0 +1,17 @@
+# Development and test dependencies, pinned.
+#
+# Python 3.14 (Home Assistant 2026.x needs >= 3.14.2):
+#   uv venv .venv --python 3.14 && uv pip install --python .venv/bin/python -r requirements-dev.txt
+#
+# pytest-homeassistant-custom-component pins Home Assistant itself. 0.13.375 = HA 2026.10.4, the newest
+# release of the harness at the time of writing (none for 2026.11 yet); the integration runs on 2026.11.3.
+pytest-homeassistant-custom-component==0.13.375
+
+# The integration's own requirements (manifest.json: pypdf pinned; beautifulsoup4 ">=" because Home
+# Assistant itself ships it and hassfest requires a minimum version for such packages)
+beautifulsoup4==4.15.0
+pypdf==7.2.0
+
+# Lint and type checks
+ruff==0.14.9
+mypy==1.19.1

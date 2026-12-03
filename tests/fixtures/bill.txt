@@ -1,0 +1,43 @@
+Natural gas
+We're here to help
+Amount to be withdrawn: Your account
+$123.45
+ Account number: 0000000
+Due Wednesday, Dec 2, 2026
+Billing period: Oct 10 - Nov 10, 2026
+Billing date: Nov 10, 2026
+Payment will automatically be withdrawn from
+your financial institution on the due date of your bill.
+6.7 GJ
+12.8 GJ
+Your natural gas usage
+Due date: Dec 2, 2026
+Amount due: $123.45
+Your meter reading
+Meter number: TEST000 Point of delivery: 000
+This bill actual reading: 2108 (Nov 10, 2026)
+Last bill estimated reading: 2000 (Oct 9, 2026)
+Conversion factor: 0.1185000
+Bill details
+Residential
+Last bill (Sep 12 - Oct 09)________________________ $98.76
+Payment received (Nov 02, 2026) _____________ $98.76CR
+Balance from last bill________________________________ $0.00
+Gas charges: Oct 10 - Nov 10, 2026
+ Basic charge (32 days at 0.4216 per day) __________________ $13.49¦<CR
+Daily fee that covers part of the cost of being
+connected to our system
+ Delivery (12.8 GJ at 5.000 per GJ) ___________________________ $64.00¦<CR
+Prior to Nov 01, 2026
+ Storage & transport (8.0 GJ at 2.000 per GJ)
+{Including 0.2 GJ RNG} ________________________________________________ $16.00¦<CR
+Effective Nov 01, 2026
+ Storage & transport (4.8 GJ at 2.500 per GJ)
+{Including 0.1 GJ RNG} ________________________________________________ $12.00¦<CR
+ Cost of gas (12.5 GJ at 1.200 per GJ) _________________________ $15.00¦<CR
+Market price of the gas you used
+ BC clean energy levy (0.40% of ¦ amounts)_______________$0.48CR
+Supports clean energy technology
+GST (5% of < amounts)_________________________________ $6.02
+Total gas charges_________________________________ $126.99
+Withdrawal amount _____________ $126.99

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html><head><title>Account details &gt; FortisBC</title></head>
+<body>
+<form id="userinfi_logout_form" name="userinfi_logout_form" method="post" action="/hcl-axon.com~iem~cssweb/pages/account/account_details.xhtml">
+<input type="hidden" name="userinfi_logout_form" value="userinfi_logout_form" />
+<input type="hidden" name="userinfi_logout_form:logoutInititaed" value="" />
+<input type="hidden" name="javax.faces.ViewState" value="_id101" />
+</form>
+<form id="navigation" name="navigation" method="post" action="/hcl-axon.com~iem~cssweb/pages/account/account_details.xhtml">
+<input type="hidden" name="navigation" value="navigation" />
+<a id="navigation:paymentHistory" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.getElementById('navigation'),{'navigation:paymentHistory':'navigation:paymentHistory'},'');}return false">Bill &amp; payment history</a>
+<a id="navigation:consumptionHistory" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.getElementById('navigation'),{'navigation:consumptionHistory':'navigation:consumptionHistory'},'');}return false">Usage history</a>
+<a id="navigation:multipleAccount" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.getElementById('navigation'),{'navigation:multipleAccount':'navigation:multipleAccount'},'');}return false">Accounts summary</a>
+<input type="hidden" name="javax.faces.ViewState" value="_id101" />
+</form>
+
+<form id="summarySectionForm" name="summarySectionForm" method="post" action="/hcl-axon.com~iem~cssweb/pages/account/account_details.xhtml">
+<input type="hidden" name="summarySectionForm" value="summarySectionForm" />
+<div class="mnWrap2"><span class="gasLogo">Natural gas</span>
+<span class="summary-textNew">You currently owe <button type="button" class="btn btn-link"><i class="icon-info"></i></button></span><br />
+<span class="text-ahead" style="color: #fff"> $123.<sup>45</sup></span>
+<span class="block text-success1 text-30"></span>
+<span class="pdf-box"><a href="/hcl-axon.com~iem~cssweb/viewPDF?recInvSeqUID=00000000-fake-0000-0000-000000000003&amp;xls=&amp;pageReqFrom=acctDetails" target="blank">View current bill (PDF)</a></span>
+</div>
+<div class="bill-section">
+<div class="last-bill"><h4>Last bill</h4><div class="currency"> $123.45 </div><div> Withdrawal on Dec 2, 2026 </div></div>
+<div class="next-bill"><h4>Your next bill</h4><div class="currency"> Dec 9, 2026</div><div>7 days from now </div></div>
+<div class="last-payment"><h4>Last payment</h4><div class="currency"> $98.76 </div><div> On Nov 2, 2026 </div></div>
+</div>
+<div class="separator-hr"></div>
+<div> Account number: 1234567 </div>
+<div>Name: Test Customer</div>
+<input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="_id101" autocomplete="off" />
+</form>
+<form id="graph1" name="graph1" method="post" action="/hcl-axon.com~iem~cssweb/pages/account/account_details.xhtml" class="form-horizontal">
+<input type="hidden" name="graph1" value="graph1" />
+<script id="graph1:j_id232" type="text/javascript">//<![CDATA[
+loadConsumpGraph=function(a,b,c,d,e,f,g,h){A4J.AJAX.Submit('_viewRoot','graph1',null,{'actionUrl':'/hcl-axon.com~iem~cssweb/pages/account/account_details.xhtml?javax.portlet.faces.DirectLink=true','oncomplete':function(request,event,data){graphAJAXcallback(data)},'parameters':{'a':a||'','b':b||'','c':c||'0099999991','d':d||'Mar 14, 2026','e':e||'','graph1:j_id232':'graph1:j_id232','f':f||'0099999992','g':g||'0099999993','h':h||'000001234567'} } )};
+//]]></script>
+<input type="submit" name="graph1:arrHist" value="View usage history" />
+<input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="_id101" autocomplete="off" />
+</form>
+</body></html>

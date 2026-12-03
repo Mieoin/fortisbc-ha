@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html><head><title>Bill &amp; payment history &gt; FortisBC</title></head>
+<body>
+<form id="userinfi_logout_form" name="userinfi_logout_form" method="post" action="/hcl-axon.com~iem~cssweb/pages/account/account_details.xhtml">
+<input type="hidden" name="userinfi_logout_form" value="userinfi_logout_form" />
+<input type="hidden" name="userinfi_logout_form:logoutInititaed" value="" />
+<input type="hidden" name="javax.faces.ViewState" value="_id101" />
+</form>
+<form id="navigation" name="navigation" method="post" action="/hcl-axon.com~iem~cssweb/pages/account/account_details.xhtml">
+<input type="hidden" name="navigation" value="navigation" />
+<a id="navigation:paymentHistory" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.getElementById('navigation'),{'navigation:paymentHistory':'navigation:paymentHistory'},'');}return false">Bill &amp; payment history</a>
+<a id="navigation:consumptionHistory" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.getElementById('navigation'),{'navigation:consumptionHistory':'navigation:consumptionHistory'},'');}return false">Usage history</a>
+<a id="navigation:multipleAccount" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.getElementById('navigation'),{'navigation:multipleAccount':'navigation:multipleAccount'},'');}return false">Accounts summary</a>
+<input type="hidden" name="javax.faces.ViewState" value="_id101" />
+</form>
+
+<h1>Bill &amp; payment history</h1>
+<form id="billPymtHistory" name="billPymtHistory" method="post" action="/hcl-axon.com~iem~cssweb/pages/billing/billpymthistory.xhtml" class="form">
+<input type="hidden" name="billPymtHistory" value="billPymtHistory" />
+<select id="billPymtHistory:selectRecentPymtFilter" name="billPymtHistory:selectRecentPymtFilter" class="from-the form-control" size="1">
+<option value="-6" selected="selected">Last 6 months</option><option value="-12">Last 12 months</option><option value="-24">Last 24 months</option><option value="py">Previous calendar year</option><option value="custom">Custom</option></select>
+<input id="billPymtHistory:billPymtHisDateFrom" type="text" name="billPymtHistory:billPymtHisDateFrom" value="Jun 2, 2026" />
+<input id="billPymtHistory:billPymtHisDateTo" type="text" name="billPymtHistory:billPymtHisDateTo" value="Dec 2, 2026" />
+<input id="billPymtHistory:viewBillBtn" type="submit" name="billPymtHistory:viewBillBtn" value="Update" style="display: none;" />
+<table class="table">
+<tr><th>Date</th><th>Type</th><th>Amount</th><th>View bill</th></tr>
+<tr><td>Dec 2, 2026</td><td>Payment</td><td>$123.45</td><td></td></tr>
+<tr><td>Oct 10 - Nov 10, 2026</td><td>Bill</td><td>$123.45</td><td><a href="/hcl-axon.com~iem~cssweb/viewPDF?recInvSeqUID=00000000-fake-0000-0000-000000000003&amp;xls=&amp;pageReqFrom=billPymtHistory">PDF</a></td></tr>
+<tr><td>Nov 2, 2026</td><td>Payment</td><td>$98.76</td><td></td></tr>
+<tr><td>Sep 12 - Oct 9, 2026</td><td>Bill</td><td>$98.76</td><td><a href="/hcl-axon.com~iem~cssweb/viewPDF?recInvSeqUID=00000000-fake-0000-0000-000000000002&amp;xls=&amp;pageReqFrom=billPymtHistory">PDF</a></td></tr>
+<tr><td>Aug 13 - Sep 11, 2026</td><td>Bill</td><td>$55.10</td><td></td></tr>
+<tr><td>Someday</td><td>Bill</td><td>$1.00</td><td></td></tr>
+<tr><td>Sometime</td><td>Payment</td><td>$1.00</td><td></td></tr>
+<tr><td>Oct 1, 2026</td><td>Adjustment</td><td>$0.00</td><td></td></tr>
+<tr><td>short row</td></tr>
+</table>
+<input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="_id103" autocomplete="off" />
+</form>
+</body></html>
