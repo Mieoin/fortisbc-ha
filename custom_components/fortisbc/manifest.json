@@ -1,6 +1,9 @@
 {
   "domain": "fortisbc",
   "name": "FortisBC",
+  "categories": [
+    "energy.meters_monitoring"
+  ],
   "codeowners": [
     "@Mieoin"
   ],

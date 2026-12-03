@@ -21,3 +21,5 @@ All notable changes to this project are documented here. The format follows
   24 months is kept.
 - Bill PDFs are read once for line items, rates and meter readings.
 - Diagnostics with the username, password and account number redacted.
+- Ready for Home Assistant's Marketplace: brand icon in `brand/`, `categories` in the manifest,
+  translations shipped in `translations/` only.

@@ -21,5 +21,3 @@ jobs:
       - uses: hacs/action@main
         with:
           category: integration
-          # No FortisBC logo in home-assistant/brands (it's FortisBC's trademark)
-          ignore: brands

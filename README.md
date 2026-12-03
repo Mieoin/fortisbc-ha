@@ -47,8 +47,9 @@ hourly readings, they can be recorded as they are instead (the spreading step is
 
 ## Installation
 
-**HACS:** add this repository as a custom repository (category *Integration*), install *FortisBC*,
-and restart Home Assistant.
+**Marketplace** (built into Home Assistant 2026.11 and later; HACS on older versions): **Settings →
+Marketplace**, add this repository by its link (type *Integration*), install *FortisBC*, and restart
+Home Assistant.
 
 **By hand:** copy `custom_components/fortisbc` into your Home Assistant `config/custom_components/`
 folder and restart.
@@ -105,4 +106,5 @@ addresses, or account, meter or point-of-delivery numbers in this repository.
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). The icon (`assets/icon.svg`, rendered to `custom_components/fortisbc/brand/`)
+is original artwork: a generic gas flame, not FortisBC's logo.

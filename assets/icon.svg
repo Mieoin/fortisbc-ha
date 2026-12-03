@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 6 242 242">
+  <!-- Original artwork for the fortisbc-ha integration: a generic natural gas flame. Not FortisBC's logo. -->
+  <defs>
+    <linearGradient id="outer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#42A5F5"/>
+      <stop offset="1" stop-color="#0D47A1"/>
+    </linearGradient>
+    <linearGradient id="inner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E3F2FD"/>
+      <stop offset="1" stop-color="#64B5F6"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#outer)" d="M128 8 C150 60 214 92 214 160 C214 214 175 248 128 248 C81 248 42 214 42 160
+    C42 118 70 92 86 62 C92 96 104 112 118 118 C112 80 116 40 128 8 Z"/>
+  <path fill="url(#inner)" d="M128 120 C140 150 172 162 172 196 C172 224 152 240 128 240 C104 240 84 224 84 196
+    C84 176 98 162 106 148 C110 166 118 172 124 174 C120 156 122 136 128 120 Z"/>
+</svg>
