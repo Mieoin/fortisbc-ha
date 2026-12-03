@@ -86,6 +86,8 @@ def test_page_kinds() -> None:
     assert parsers.is_logged_in(load_fixture("summary.html"))
     assert not parsers.is_logged_in(load_fixture("login_page.html"))
     assert parsers.is_glitch("https://www.fortisbc.com/ciam/we-are-sorry-there-has-been-a-glitch/")
+    assert parsers.is_session_timeout("https://ciam.fortisbc.com/iam/im/timeout.jsp")
+    assert not parsers.is_session_timeout("https://ciam.fortisbc.com/siteminderagent/forms/fbclogin.fcc?x=timeout")
     assert parsers.is_challenge("<html><title>Just a moment...</title>")
     assert parsers.is_challenge('<div class="g-recaptcha" data-sitekey="x"></div>')
     assert not parsers.is_challenge(load_fixture("login_page.html"))

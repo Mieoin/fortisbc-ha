@@ -12,7 +12,7 @@ import io
 import json
 import re
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 from bs4 import BeautifulSoup, Tag
 
@@ -136,6 +136,15 @@ def is_logged_in(html: str) -> bool:
 def is_glitch(url: str) -> bool:
     """FortisBC's generic sign-in error page ('We are sorry, there has been a glitch')."""
     return "we-are-sorry" in url
+
+
+def is_session_timeout(url: str) -> bool:
+    """SiteMinder's 'session timed out' page (ciam.fortisbc.com/iam/im/timeout.jsp).
+
+    FortisBC ends an idle session after 20-30 minutes; the next request lands here once, and only
+    the attempt after that is offered the login form.
+    """
+    return "/timeout" in urlsplit(url).path.lower()
 
 
 def is_challenge(html: str) -> bool:

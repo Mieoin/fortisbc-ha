@@ -250,6 +250,10 @@ class FortisBCClient:
         """Open the account summary, signing in only if FortisBC asks for the password."""
         page = await self._fetch("GET", SUMMARY_URL)
         if not parsers.is_logged_in(page.text):
+            if parsers.is_session_timeout(page.url):
+                _LOGGER.debug("FortisBC ended the idle session; signing in again")
+                self._session.cookie_jar.clear()
+                page = await self._fetch("GET", LOGIN_URL)
             await self._sign_in(page)
             assert self._page is not None
             page = self._page

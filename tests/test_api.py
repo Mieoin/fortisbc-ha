@@ -176,6 +176,17 @@ async def test_summary_signs_in(session: FakeSession) -> None:
     assert len(session.posted(FORM_URL)) == 1
 
 
+async def test_summary_after_idle_timeout(session: FakeSession) -> None:
+    """FortisBC ended the idle session: its timeout page, then a fresh sign-in with no old cookies."""
+    sign_in_routes(session)
+    timeout = "https://ciam.fortisbc.com/iam/im/timeout.jsp"
+    session.add("GET", timeout, FakeResponse(200, "<html><p>Your session has timed out.</p></html>"))
+    session.add("GET", SUMMARY_URL, redirect(timeout), page("summary.html"))
+    assert (await client(session).async_get_summary()).account == "1234567"
+    assert session.cookie_jar.cleared == 1
+    assert len(session.posted(FORM_URL)) == 1
+
+
 async def test_summary_reopened_after_sign_in(session: FakeSession) -> None:
     """Signed in, but the portal opened another page: the summary is opened again."""
     sign_in_routes(session)

@@ -67,6 +67,16 @@ class FakeResponse:
         return False
 
 
+class FakeCookieJar:
+    """Counts clear() calls."""
+
+    def __init__(self) -> None:
+        self.cleared = 0
+
+    def clear(self) -> None:
+        self.cleared += 1
+
+
 Responder = FakeResponse | BaseException | Callable[[str, dict[str, str] | None], FakeResponse]
 
 
@@ -80,6 +90,7 @@ class FakeSession:
         self.routes: list[tuple[str, str, deque[Responder]]] = []
         self.calls: list[tuple[str, Any, dict[str, str] | None]] = []
         self.closed = False
+        self.cookie_jar = FakeCookieJar()
 
     def add(self, method: str, prefix: str, *responses: Responder) -> FakeSession:
         self.routes.insert(0, (method, prefix, deque(responses)))
