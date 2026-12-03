@@ -15,7 +15,7 @@ All notable changes to this project are documented here. The format follows
   account when a login holds several.
 - Sensors: balance owing, last bill, bill due date, next bill date, last payment, last billing period
   usage (GJ) and average temperature, meter reading, basic charge, cost of gas, and the variable rate
-  including GST (usable as the Energy dashboard gas price).
+  including GST.
 - External statistics `fortisbc:<account>_gas_consumption` (GJ) and `fortisbc:<account>_gas_cost`
   (CAD), each billing period spread evenly over its hours in local time; history beyond the portal's
   24 months is kept.

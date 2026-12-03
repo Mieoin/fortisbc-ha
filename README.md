@@ -24,7 +24,9 @@ One device per account, with these sensors:
 | Cost of gas | CAD/GJ | newest bill PDF |
 | Variable rate incl. GST | CAD/GJ | newest bill PDF: delivery + storage & transport + cost of gas, with GST and the BC clean energy levy; attributes: each part |
 
-The variable rate is the cost of one more GJ, so it can serve as the gas price in the Energy dashboard.
+The variable rate is the cost of one more GJ. The Energy dashboard doesn't need it: Home Assistant
+doesn't allow a price entity together with an external statistic, so costs come from the cost
+statistic below.
 
 ### Energy dashboard statistics
 
