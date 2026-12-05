@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-04
+
+### Changed
+
+- `hacs.json` declares the country (`CA`): FortisBC serves British Columbia only, and the Marketplace
+  catalog asks single-country repositories to say so. No change to the integration itself.
+
 ## [0.1.0] - 2026-12-02
 
 ### Added
