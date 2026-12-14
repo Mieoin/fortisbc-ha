@@ -30,8 +30,12 @@ KEEP_PAYMENTS = 24
 
 
 def create_client(hass: HomeAssistant, username: str, password: str, account: str | None = None) -> FortisBCClient:
-    """A client with its own cookie jar (the sign-in sets many cookies; keep them apart)."""
-    session = async_create_clientsession(hass, cookie_jar=aiohttp.CookieJar())
+    """A client with its own cookie jar (the sign-in sets many cookies; keep them apart).
+
+    The client owns the session and releases it in ``async_close`` (config flow and unload alike),
+    hence ``auto_cleanup=False``.
+    """
+    session = async_create_clientsession(hass, auto_cleanup=False, cookie_jar=aiohttp.CookieJar())
     return FortisBCClient(session, username, password, account)
 
 

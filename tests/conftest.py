@@ -112,7 +112,7 @@ class FakeSession:
     def get(self, url: Any, **kwargs: Any) -> FakeResponse:
         return self.request("GET", url, **kwargs)
 
-    async def close(self) -> None:
+    def detach(self) -> None:
         self.closed = True
 
     def posted(self, prefix: str) -> list[dict[str, str] | None]:

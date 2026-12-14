@@ -16,7 +16,13 @@ from homeassistant.components.recorder.statistics import get_last_statistics
 from homeassistant.config_entries import ConfigEntryState
 from homeassistant.core import HomeAssistant
 
-from custom_components.fortisbc.coordinator import Bill, FortisBCCoordinator, FortisBCData, storage_key
+from custom_components.fortisbc.coordinator import (
+    Bill,
+    FortisBCCoordinator,
+    FortisBCData,
+    create_client,
+    storage_key,
+)
 from custom_components.fortisbc.models import Summary
 
 from .conftest import (
@@ -148,6 +154,18 @@ async def test_code_request_starts_reauth(hass: HomeAssistant, session: FakeSess
         await hass.config_entries.async_setup(entry.entry_id)
         await hass.async_block_till_done()
     assert entry.state is ConfigEntryState.SETUP_ERROR
+
+
+async def test_client_releases_real_session(hass: HomeAssistant, caplog: pytest.LogCaptureFixture) -> None:
+    """With HA's own session (not the fake): closing ends it without HA's close() warning."""
+    client = create_client(hass, "user@example.com", "s3cret")
+    session = client._session
+    connector = session.connector
+    assert connector is not None
+    await client.async_close()
+    assert session.closed
+    assert not connector.closed  # HA's shared connector stays open for everyone else
+    assert "closes the Home Assistant aiohttp session" not in caplog.text
 
 
 async def test_portal_down_retries(hass: HomeAssistant, session: FakeSession) -> None:

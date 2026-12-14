@@ -6,6 +6,18 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Signing in through the config flow and unloading the integration no longer log Home Assistant's
+  "closes the Home Assistant aiohttp session" warning: the client's session is created with
+  `auto_cleanup=False` and detached instead of closed. The tests' fake session no longer hides this,
+  and a new test runs the client on Home Assistant's real session.
+
+### Changed
+
+- README: install from the Marketplace by searching for *FortisBC* (it is in the default catalog now);
+  adding the repository by its link stays as a fallback.
+
 ## [0.1.1] - 2026-12-04
 
 ### Changed

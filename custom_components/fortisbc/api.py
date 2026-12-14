@@ -110,8 +110,12 @@ class FortisBCClient:
         self._code_form: _CodeForm | None = None
 
     async def async_close(self) -> None:
-        """Close the client's session (it owns it: see coordinator.create_client)."""
-        await self._session.close()
+        """Release the client's session (it owns it: see coordinator.create_client).
+
+        ``detach()``, not ``close()``: Home Assistant's sessions share one connector, and HA replaces
+        their ``close()`` with a warning. Detaching ends the session and leaves the connector open.
+        """
+        self._session.detach()
 
     @property
     def account(self) -> str | None:

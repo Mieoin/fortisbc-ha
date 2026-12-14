@@ -48,8 +48,8 @@ hourly readings, they can be recorded as they are instead (the spreading step is
 ## Installation
 
 **Marketplace** (built into Home Assistant 2026.11 and later; HACS on older versions): **Settings →
-Marketplace**, add this repository by its link (type *Integration*), install *FortisBC*, and restart
-Home Assistant.
+Marketplace**, search for *FortisBC*, install it, and restart Home Assistant. If your Marketplace
+doesn't list it yet, add this repository by its link (type *Integration*) and install it from there.
 
 **By hand:** copy `custom_components/fortisbc` into your Home Assistant `config/custom_components/`
 folder and restart.
